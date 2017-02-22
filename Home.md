@@ -13,31 +13,31 @@ There is always more to do and I'm sure there are some better ways to do them, b
 
 ### File Menu
 
-![File Menu](https://www.rlfpllc.com/dl/gtkwrite/menu_file.png)
-[File Menu](https://www.rlfpllc.com/dl/gtkwrite/menu_file.png)
+* ![File Menu](https://www.rlfpllc.com/dl/gtkwrite/menu_file.png)
+* [File Menu (image link)](https://www.rlfpllc.com/dl/gtkwrite/menu_file.png)
 
 ### Edit Menu
 
-![Edit Menu](https://www.rlfpllc.com/dl/gtkwrite/menu_edit.png)
-[Edit Menu](https://www.rlfpllc.com/dl/gtkwrite/menu_edit.png)
+* ![Edit Menu](https://www.rlfpllc.com/dl/gtkwrite/menu_edit.png)
+* [Edit Menu (image link)](https://www.rlfpllc.com/dl/gtkwrite/menu_edit.png)
 
 ### Tools Menu
 
-![Tools Menu](https://www.rlfpllc.com/dl/gtkwrite/menu_tools.png)
-[Tools Menu](https://www.rlfpllc.com/dl/gtkwrite/menu_tools.png)
+* ![Tools Menu](https://www.rlfpllc.com/dl/gtkwrite/menu_tools.png)
+* [Tools Menu (image link)](https://www.rlfpllc.com/dl/gtkwrite/menu_tools.png)
 
 ### Find/Replace Dialog
 
-![Find-Replace Dialog](https://www.rlfpllc.com/dl/gtkwrite/dlg_find_replace.png)
-[Find-Replace Dialog](https://www.rlfpllc.com/dl/gtkwrite/dlg_find_replace.png)
+* ![Find-Replace Dialog](https://www.rlfpllc.com/dl/gtkwrite/dlg_find_replace.png)
+* [Find-Replace Dialog (image link)](https://www.rlfpllc.com/dl/gtkwrite/dlg_find_replace.png)
 
 ### Settings/Preferences
 
-![Settings-Appearance](https://www.rlfpllc.com/dl/gtkwrite/settings_appearance.png)
-[Settings-Appearance](https://www.rlfpllc.com/dl/gtkwrite/settings_appearance.png)
+* ![Settings-Appearance](https://www.rlfpllc.com/dl/gtkwrite/settings_appearance.png)
+* [Settings-Appearance (image link)](https://www.rlfpllc.com/dl/gtkwrite/settings_appearance.png)
 
-![Settings-Editing](https://www.rlfpllc.com/dl/gtkwrite/settings_editing.png)
-[Settings-Editing](https://www.rlfpllc.com/dl/gtkwrite/settings_editing.png)
+* ![Settings-Editing](https://www.rlfpllc.com/dl/gtkwrite/settings_editing.png)
+* [Settings-Editing (image link)](https://www.rlfpllc.com/dl/gtkwrite/settings_editing.png)
 
 (*note: if the images are not available, iptables is most likely to blame.. on my end, I've included links to the images as well.)
 
