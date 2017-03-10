@@ -44,5 +44,8 @@ There is always more to do and I'm sure there are some better ways to do them, b
 * ![Settings-Editing](https://www.rlfpllc.com/dl/gtkwrite/settings_editing.png)
 * [Settings-Editing (image link)](https://www.rlfpllc.com/dl/gtkwrite/settings_editing.png)
 
+* ![Settings-Load/Save](https://www.rlfpllc.com/dl/gtkwrite/settings_filesave.png)
+* [Settings-Load/Save (image link)](https://www.rlfpllc.com/dl/gtkwrite/settings_filesave.png)
+
 (*note: if the images are not available, iptables is most likely to blame.. on my end, I've included links to the images as well.)
 
