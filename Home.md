@@ -11,6 +11,11 @@ There is always more to do and I'm sure there are some better ways to do them, b
 
 ***
 
+### Editor Screenshot
+
+* ![Screenshot](https://www.rlfpllc.com/dl/gtkwrite/gtkedit_screenshot.png)
+* [Screenshot (image link)](https://www.rlfpllc.com/dl/gtkwrite/gtkedit_screenshot.png)
+
 ### Menu/Toolbar
 
 * ![Menu/Toolbar](https://www.rlfpllc.com/dl/gtkwrite/toolbar.png)
@@ -25,6 +30,11 @@ There is always more to do and I'm sure there are some better ways to do them, b
 
 * ![Edit Menu](https://www.rlfpllc.com/dl/gtkwrite/menu_edit.png)
 * [Edit Menu (image link)](https://www.rlfpllc.com/dl/gtkwrite/menu_edit.png)
+
+### View Menu
+
+* ![View Menu](https://www.rlfpllc.com/dl/gtkwrite/menu_view.png)
+* [View Menu (image link)](https://www.rlfpllc.com/dl/gtkwrite/menu_view.png)
 
 ### Tools Menu
 
